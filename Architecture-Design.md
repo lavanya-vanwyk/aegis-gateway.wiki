@@ -21,3 +21,8 @@ The gateway acts as a reverse proxy, intercepting all traffic between the front-
 ### Layer 3: The LLM Provider
 
 This is the external API (OpenAI, Anthropic, or a locally hosted model). It receives a completely sanitized prompt, generates the logic or response, and returns it to the gateway.
+
+
+***
+### Example of Proxy Flow
+<img width="693" height="1442" alt="Zero-Trust Privacy Gateway Sprint Planning" src="https://github.com/user-attachments/assets/9efa1e28-eeb8-4017-9062-892a0723f70d" />
