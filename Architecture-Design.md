@@ -36,9 +36,9 @@ However, using a raw transformer model like RoBERTa by itself as an inline API g
 While it would have been interesting exercise to fine-tune a BERT model like RoBERTa for this task, there are two main reasons why I chose Presidio.
 
 1. Latency and Compute Overhead
--  RoBERTa: Running text through a large transformer model for token classification requires significant compute. On standard CPU hardware, this can add anywhere from several hundred milliseconds to multiple seconds per prompt. To get the latency down to an acceptable gateway speed (e.g., <50ms), I would have to host the model on dedicated GPU infrastructure.
+-    RoBERTa: Running text through a large transformer model for token classification requires significant compute. On standard CPU hardware, this can add anywhere from several hundred milliseconds to multiple seconds per prompt. To get the latency down to an acceptable gateway speed (e.g., <50ms), I would have to host the model on dedicated GPU infrastructure.
 
--  Presidio: Presidio is lightweight by design. It uses fast regex and rule-based recognizers for structured data, and pipes more complex entity detection (like names) into smaller, highly optimized spaCy models or tiny BERT variants that can run incredibly fast on basic CPU instances.
+-    Presidio: Presidio is lightweight by design. It uses fast regex and rule-based recognizers for structured data, and pipes more complex entity detection (like names) into smaller, highly optimized spaCy models or tiny BERT variants that can run incredibly fast on basic CPU instances.
 
 2. Deterministic vs. Probabilistic Matching
 
