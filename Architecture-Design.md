@@ -25,4 +25,4 @@ This is the external API (OpenAI, Anthropic, or a locally hosted model). It rece
 
 ***
 ### Example of Proxy Flow
-<img width="693" height="1442" alt="Zero-Trust Privacy Gateway Sprint Planning" src="https://github.com/user-attachments/assets/9efa1e28-eeb8-4017-9062-892a0723f70d" />
+<img height="960" alt="Zero-Trust Privacy Gateway Sprint Planning" src="https://github.com/user-attachments/assets/9efa1e28-eeb8-4017-9062-892a0723f70d" />
