@@ -1,4 +1,4 @@
-# Bye BaseHTTPMiddleWare
+# Bye-bye BaseHTTPMiddleWare
 When engineering the Aegis Gateway, I replaced the standard tools I initially planned to use: Python’s built-in logging module and FastAPI/Starlette’s BaseHTTPMiddleware, with a pure **ASGI (Asynchronous Server Gateway Interface)** implementation coupled with [Loguru](https://github.com/delgan/loguru).
 
 ## 1. The Middleware Layer: ASGI vs. BaseHTTPMiddleware
