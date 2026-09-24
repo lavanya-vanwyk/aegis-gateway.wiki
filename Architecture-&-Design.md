@@ -4,7 +4,7 @@ The Flow: A user submits a prompt containing sensitive data. The proxy intercept
 
 This is the user-facing application where the initial prompt is generated.
 
--    The Build: A mobile interface built in Flutter. It handles the user session and captures the raw input.
+-    The Build: A mobile interface built in Flutter (TBD). It handles the user session and captures the raw input.
 
 -    The Constraint: The front-end is entirely "dumb" to the masking process. It sends raw data to the gateway and receives the final, readable output, and never communicates directly with the LLM.
 
